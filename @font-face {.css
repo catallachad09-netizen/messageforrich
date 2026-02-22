@@ -1,0 +1,6 @@
+@font-face {
+    font-family: 'Serendipity';
+    src: url('fonts/Serendipity.woff2') format('woff2'),
+         url('fonts/Serendipity.woff') format('woff');
+    /* Add other formats as needed */
+}
